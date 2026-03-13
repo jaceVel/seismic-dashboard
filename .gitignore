@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Generated outputs (large files - not tracked)
+*.jpg
+*.jpeg
+*.mp4
+*.avi
+
+# Seismic data files (large binary)
+*.segy
+*.sgy
+*.npy
+*.pkl
+
+# Temp files
+*.tmp
+temp_trail_imagery.png
+
+# Tracking files generated at runtime
+processed_files_*.json
+
+# OS
+.DS_Store
+Thumbs.db
